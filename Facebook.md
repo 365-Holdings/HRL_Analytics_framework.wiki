@@ -22,4 +22,4 @@
 * Ex
 
 ### 365 BizMgr
-* Shared Assets 
+* Shared Asset Permissions
