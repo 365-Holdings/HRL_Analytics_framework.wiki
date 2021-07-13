@@ -1,10 +1,10 @@
 Link Guide
 ***
-- [Adwords](www.google.com)
-- [Bing](www.google.com)
-- [Facebook](www.google.com)
-- [Google Analytics](www.google.com)
-- [Google Tag Manager](www.google.com)
-- [ReCharge](www.google.com)
-- [Wicked](www.google.com)
+- [Adwords](https://ads.google.com/home/#!/)
+- [Bing](https://ui.ads.microsoft.com/)
+- [Facebook](www.facebook.com)
+- [Google Analytics](https://analytics.google.com/analytics/web/provision/#/provision)
+- [Google Tag Manager](https://tagmanager.google.com/)
+- [ReCharge](https://rechargepayments.com/)
+- [Wicked](https://www.wickedreports.com/)
 
