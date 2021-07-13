@@ -1,5 +1,3 @@
-# Custom Channel Grouping
-
 ## User Story
 > Ex
 
