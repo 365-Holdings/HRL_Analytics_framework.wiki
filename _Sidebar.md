@@ -1,6 +1,4 @@
 Links
 ***
+- [Google](www.google.com)
 
-<a href="www.google.com">
-### Google
-</a>
