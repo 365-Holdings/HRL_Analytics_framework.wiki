@@ -1,5 +1,3 @@
-# Adwords
-
 ## User Story
 > Ex
 
