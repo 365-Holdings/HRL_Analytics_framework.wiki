@@ -1,4 +1,4 @@
 Links
 ***
 
-* [Google Tag Manager] (www.google.com)
+<a href="www.google.com">[Google]</a>
