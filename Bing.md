@@ -1,5 +1,3 @@
-# Bing
-
 ## User Story
 > Ex
 
