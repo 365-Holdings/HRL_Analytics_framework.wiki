@@ -1,5 +1,3 @@
-# Recharge
-
 ## User Story
 > Ex
 
