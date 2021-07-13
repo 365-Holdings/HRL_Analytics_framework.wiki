@@ -10,7 +10,7 @@
 ### Paid Branded Search
 * Ex
 
-Paid Generic Search
+### Paid Generic Search
 * Ex
 
 ### Organic Search
