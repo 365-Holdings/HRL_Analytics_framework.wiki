@@ -1,5 +1,3 @@
-# Google Analytics
-
 ## User Story
 
 ### Views
