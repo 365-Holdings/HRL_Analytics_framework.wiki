@@ -16,13 +16,6 @@ Paid Generic Search
 ### Organic Search
 * Ex
 
-***
-
-Primary Knowledge Sources:
-1. Ex
-2. Ex
-3. Ex 
-
 ### Affiliate
 * Ex
 
@@ -37,3 +30,10 @@ Primary Knowledge Sources:
 
 ### Direct/None
 * Ex
+
+***
+
+Primary Knowledge Sources:
+1. Ex
+2. Ex
+3. Ex 
