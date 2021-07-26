@@ -2,6 +2,7 @@
 
 ### Onboarding
 During the onboarding process, you will be prompted with an onboarding questionnaire(example below), which is where you will provide the top 10 marketing tags for Elevar to review, along with any additional questions/information to guide them forward. 
+<br/>
 ![Onboarding Questionnaire](https://github.com/365-Holdings/HRL_Analytics_framework/blob/main/Elevar_setup.png)
 
 ### Providing Access
