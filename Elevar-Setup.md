@@ -1,4 +1,4 @@
-<p>Below is the basic setup of Elevar</p>
+<p>Below is the basic setup of Elevar for HRL</p>
 
 ### Onboarding
 
