@@ -15,7 +15,7 @@ After finished the onboarding questionnaire, Elevar will need to be provided acc
 ### Create Facebook CAPI
 * Click [here](https://knowledge.getelevar.com/how-to-create-facebook-conversion-api-token) to follow the steps to Create your CAPI token.
 
-### Publish
+### Test & Publish
 * For additional information on publishing your container, click [here](https://support.google.com/tagmanager/answer/6107163?hl=en).
 
 * For more information on testing your container, click [here](https://support.google.com/tagmanager/answer/6107056?hl=en&ref_topic=9001798).
