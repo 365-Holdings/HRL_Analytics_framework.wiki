@@ -21,5 +21,5 @@ After finished the onboarding questionnaire, Elevar will need to be provided acc
 * For more information on testing your container, click [here](https://support.google.com/tagmanager/answer/6107056?hl=en&ref_topic=9001798).
 
 ## Server Side Container
-* Elevar will create initial setup and maintenance of the Server Side container. 
+* Elevar will create initial setup and maintenance of the Server Side container. For additional information on the server side container, visit the [Google Tag Manager](https://github.com/365-Holdings/HRL_Analytics_framework/wiki/Google-Tag-Manager) analytics page in this guide.
 
