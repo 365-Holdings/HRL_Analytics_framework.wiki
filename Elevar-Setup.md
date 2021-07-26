@@ -4,7 +4,7 @@
 
 ### Providing Access
 <p> After finished the onboarding questionnaire, Elevar will need to be provided access to the following.</p>
-* Shopify
+* * Shopify
 * Google Ads number
 * Facebook CAPI
 
