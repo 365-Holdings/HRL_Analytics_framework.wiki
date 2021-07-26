@@ -7,4 +7,5 @@ Link Guide
 - [Google Tag Manager](https://tagmanager.google.com/)
 - [ReCharge](https://rechargepayments.com/)
 - [Wicked](https://www.wickedreports.com/)
+- [Elevar] (https://www.getelevar.com/)
 
