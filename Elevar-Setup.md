@@ -7,7 +7,7 @@ During the onboarding process, you will be prompted with an onboarding questionn
 
 ### Providing Access
 After finished the onboarding questionnaire, Elevar will need to be provided access to the following.
-* Shopify
+* Shopify Store Permissions
 * Google Ads number
 * Facebook CAPI
 
