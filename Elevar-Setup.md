@@ -19,3 +19,6 @@ After finished the onboarding questionnaire, Elevar will need to be provided acc
 * For additional information on publishing your container, click [here](https://support.google.com/tagmanager/answer/6107163?hl=en).
 
 * For more information on testing your container, click [here](https://support.google.com/tagmanager/answer/6107056?hl=en&ref_topic=9001798).
+
+## Server Side Container
+
