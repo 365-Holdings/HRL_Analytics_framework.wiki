@@ -1,3 +1,3 @@
 Asset Permissions:
-* Ex
-* Ex
+* Chris@365-Holdings.com
+
