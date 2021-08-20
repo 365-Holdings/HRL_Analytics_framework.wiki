@@ -10,7 +10,15 @@
 
 ### Importing & Exporting Containers
 
-### Placing GTM Tags 
+### GTM Tags 
+
+### GTM Triggers 
+
+### GTM Variables 
+
+### Shopify scripts
+
+### Webflow scripts
 
 ***
 
