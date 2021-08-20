@@ -1,6 +1,10 @@
 ### Container Setup
 
-* <a>Hairlossdhtshampoo.com</a> & <a>hairrestorelabs</a>
+* [HRL Shopify](https://www.hairlossdhtshampoo.com) & [HRL Webflow](https://hairrestorelabs.com) instances have two separate containers to track each accordingly. 
+
+* Each Container is also connected to a Server Container, which its initial setup is handled by [Elevar](https://www.getelevar.com/).
+
+* 
 
 
 ***
