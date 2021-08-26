@@ -9,7 +9,7 @@
 6. Save and refresh your site to see the results.
 
 ### Webflow scripts
-* For better understanding on where to place custum scripts inside of webflow, please visit the [Webflow Documentation](https://university.webflow.com/lesson/custom-code-in-the-head-and-body-tags) on placing script tags. 
+* For better understanding on where to place custom scripts inside of webflow, please visit the [Webflow Documentation](https://university.webflow.com/lesson/custom-code-in-the-head-and-body-tags) on placing script tags. 
 
 ***
 
