@@ -26,3 +26,8 @@
 * As of August, 2021, Elevar has setup the Data Layer.
 
 > For more information on GTM Components, visit the [Google Support Docs](https://support.google.com/tagmanager/answer/6103657?hl=en)
+
+Primary Knowledge Sources:
+1. Chris@365-Holdings.com
+2. Derek@365-Holdings.com
+3. Brad@getelevar.com
