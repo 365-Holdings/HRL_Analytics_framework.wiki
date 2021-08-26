@@ -4,7 +4,7 @@
 * Hair Restoration Laboratories, LLC Combined - Shopify & Webflow 
 
 ## Views
-* Ex
+* 
 
 ## eCommerce Events
 * Ex
