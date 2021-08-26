@@ -37,25 +37,7 @@
 6. Click Continue. The preview dialog shows how many tags, triggers and variables will be added, modified, or deleted. Click View Detailed Changes to see a list of all the items that will be affected.
 7. Once you are satisfied with the changes that will be made, click Confirm.
 
-### GTM Tags 
 
-### GTM Triggers 
-
-### GTM Variables 
-
-
-### Shopify scripts
-1. Go to your Shopify admin site.
-2. Click on “Customize”
-3. Click on “Edit code”
-4. Click on “{/} theme. liquid”
-5. Find </body> section.
-6. Save and refresh your site to see the results.
-
-### Webflow scripts
-* For better understanding on where to place custum scripts inside of webflow, please visit the [Webflow Documentation](https://university.webflow.com/lesson/custom-code-in-the-head-and-body-tags) on placing script tags. 
-
-***
 
 
 
