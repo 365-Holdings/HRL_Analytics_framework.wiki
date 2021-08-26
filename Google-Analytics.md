@@ -1,3 +1,7 @@
+## Properties 
+* Hair Restoration Laboratories, LLC - Shopify
+* Hair Restoration Laboratories, LLC ASL - Webflow
+* Hair Restoration Laboratories, LLC Combined - Shopify & Webflow 
 
 ## Views
 * Ex
@@ -8,9 +12,6 @@
 ## Lead Capture Events
 * Ex
 
-## Other Events
-* Ex
-
 ## Goals
 * Ex
 
@@ -19,6 +20,9 @@
 
 ## View Settings
 * Ex
+
+## GA4
+> When creating a UA property, a GA4 property is auto created. However, as of August, 2021, we are currently not using the GA4 properies.
 
 ***
 
