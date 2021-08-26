@@ -3,23 +3,16 @@
 * Hair Restoration Laboratories, LLC ASL - Webflow
 * Hair Restoration Laboratories, LLC Combined - Shopify & Webflow 
 
-## Views
-* 
-
-## eCommerce Events
-* Ex
-
-## Lead Capture Events
-* Ex
-
-## Goals
-* Ex
-
-## Channel Mapping
-* Ex
-
-## View Settings
-* Ex
+## GA Admin
+> For the information below, please revert to the Admin section of GA
+* Property Settings
+* Property Access Management
+* Tracking Info
+* Product Linking
+* View Settings
+* Goals
+* Channel Settings
+* eCommerce Settings
 
 ## GA4
 > When creating a UA property, a GA4 property is auto created. However, as of August, 2021, we are currently not using the GA4 properies.
