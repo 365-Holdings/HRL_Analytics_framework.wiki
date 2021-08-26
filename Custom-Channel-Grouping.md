@@ -1,5 +1,5 @@
 ## User Story
-> Ex
+> For information regarding Custom Channel Grouping, revert to Admin -> Channel Settings -> Channel Grouping.
 
 ### Paid Social
 * Ex
