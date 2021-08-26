@@ -1,4 +1,4 @@
-### Container Setup
+## Container Setup
 
 * [HRL Shopify](https://www.hairlossdhtshampoo.com) & [HRL Webflow](https://hairrestorelabs.com) instances have two separate containers to track each accordingly. 
 
