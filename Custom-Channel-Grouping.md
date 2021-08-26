@@ -1,39 +1,20 @@
 ## User Story
 > For information regarding Custom Channel Grouping, revert to Admin -> Channel Settings -> Channel Grouping.
 
-### Paid Social
-* Ex
-
-### Other Social
-* Ex
-
-### Paid Branded Search
-* Ex
-
-### Paid Generic Search
-* Ex
-
-### Organic Search
-* Ex
-
-### Affiliate
-* Ex
-
-### Broadcast Email
-* Ex
-
-### Flow Email
-* Ex
-
-### SMS
-* Ex
-
-### Direct/None
-* Ex
+### System Defined Channels
+* Direct
+* Organic Search
+* Social
+* Affiliates
+* Referral 
+* Paid Search
+* Other Advertising
+* Display
 
 ***
 
 Primary Knowledge Sources:
-1. Ex
-2. Ex
-3. Ex 
+
+1. Chris@365-Holdings.com
+2. Derek@365-Holdings.com
+3. Brad@getelevar.com
