@@ -5,7 +5,7 @@
 ### Location
 > The Tracking script tag for Wicked Reports is found under in the Wicked dashboard under Setup -> Tracking Info.
 ### Wicked | Webflow Integration
-* For better understanding on where to place custom scripts inside of webflow, please visit the Webflow Documentation on placing script tags.
+> For better understanding on where to place custom scripts inside of Webflow, please visit the Webflow Documentation on placing script tags.
 
 ### Wicked | Shopify Integration
 
