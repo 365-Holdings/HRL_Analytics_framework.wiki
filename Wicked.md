@@ -8,7 +8,12 @@
 > For better understanding on where to place custom scripts inside of Webflow, please visit the Webflow Documentation on placing script tags.
 
 ### Wicked | Shopify Integration
-
+1. Go to your Shopify admin site.
+2. Click on “Customize”
+3. Click on “Edit code”
+4. Click on “{/} theme. liquid”
+5. Find body section.
+6. Save and refresh your site to see the results.
 ***
 
 Primary Knowledge Sources:
