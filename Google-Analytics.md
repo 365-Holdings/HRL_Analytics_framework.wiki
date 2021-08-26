@@ -1,24 +1,23 @@
-## User Story
 
-### Views
+## Views
 * Ex
 
-### eCommerce Events
+## eCommerce Events
 * Ex
 
-### Lead Capture Events
+## Lead Capture Events
 * Ex
 
-### Other Events
+## Other Events
 * Ex
 
-### Goals
+## Goals
 * Ex
 
-### Channel Mapping
+## Channel Mapping
 * Ex
 
-### View Settings
+## View Settings
 * Ex
 
 ***
