@@ -25,4 +25,4 @@
 * **Data layer:** Tag manager implements a data layer to temporarily hold values in the client so that they can be used by tags, triggers, and variables.
 * As of August, 2021, Elevar has setup the Data Layer.
 
-### For more information on GTM Components, visit the [Google Support Docs](https://support.google.com/tagmanager/answer/6103657?hl=en)
+> For more information on GTM Components, visit the [Google Support Docs](https://support.google.com/tagmanager/answer/6103657?hl=en)
