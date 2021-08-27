@@ -4,7 +4,7 @@
 * Hair Restoration Laboratories, LLC Combined - Shopify & Webflow 
 
 ## GA Admin
-> For the information below, please revert to the Admin section of GA
+> For the information below, please refer to the Admin section of GA
 * Property Settings
 * Property Access Management
 * Tracking Info
@@ -15,7 +15,7 @@
 * eCommerce Settings
 
 ## GA4
-> When creating a UA property, a GA4 property is auto created. However, as of August, 2021, we are currently not using the GA4 properies.
+> When creating a UA property, a GA4 property is auto created. However, as of August, 2021, we are currently not using the GA4 properties.
 
 ***
 
