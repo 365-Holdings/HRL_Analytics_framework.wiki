@@ -44,5 +44,5 @@
 Primary Knowledge Sources:
 1. Chris@365-Holdings.com
 2. Derek@365-Holdings.com
-3. Brad@getelevar.com
+3. Help@getelevar.com
 
