@@ -1,32 +1,19 @@
 ## User Story
-> Any Microsoft Advertising user with a developer token can begin using the Bing Ads API. For advertisers placing a large number of ads or developers building advertising tools, the Bing Ads API provides a programmatic interface to Microsoft Advertising.
+>The Microsoft Advertising platform allows users to purchase and bid on PPC ads much in the same way that they can with Google Ads, but in the  Microsoft Bing search engine environment.
 
-## Get a user access token
-
-* Consider the user that you want to sign in e.g., example@contoso.com. The Bing Ads API will not accept that email address and password. Instead you need to set the AuthenticationToken header element that contains a user access token. You can think of an access token as representing a user name and password.
-
-* How can you get an access token for a user? As an application developer you'll use a Microsoft authorization URL to prompt the Microsoft Advertising user for consent. Once a user provides consent, you can get an access token and act on behalf of the user. The access token represents the user credentials who has access to one or more Microsoft Advertising accounts.
-
-1. Register an application
-
-2. Request user consent for your application to manage their Microsoft Advertising accounts
-
-3. Get access and refresh tokens
-
-4. Make your first API call
-
-
-### Conversion Settings
-* ?
-
-### Conversion Tag
-* ?
-
-### Dynamic Remarketing Tag
-* ?
+## Microsoft Ads Access
+>Access is provided through an existing Microsoft Ads Administrator. A Microsoft.com/Microsoft Live account will need to be created with your work email if one does not already exist.
 
 ### Tracking Template
-* ?
+>Microsoft Ads makes use of a UET or Universal Event Tag that must be placed on every page, as well as the order confirmation or "Thank You" page. This can be obtained in the Microsoft Ads Account. Be sure that you are in the correct account at the top, as any account you have access to will display in a dropdown.
+
+### Conversion Settings
+* There are multiple types of conversions that can be tracked; Page View, Event Action, or Purchase Action.
+
+### Conversion Tag
+* A Conversion Tag must be created for the account you wish to tack conversions with, utilizing the correct type of Conversion Tag for the action you wish to track. Recording dynamic values for purchases requires advance tag customization.
+
+
 
 ***
 
