@@ -14,7 +14,7 @@
 * Once you have added it to your website, load a page that has the pixel. This should call fbq('track', 'PageView'), which will be tracked as a PageView event in the Events Manager.
 
 ## Installing Using a Tag Manager
-*Although we recommend adding the pixel directly to your website's <head> tags, the pixel will work in most tag management and tag container solutions. For specific advice on implementing the pixel using your tag manager, please refer to your tag manager's documentation.
+* Although we recommend adding the pixel directly to your website's <head> tags, the pixel will work in most tag management and tag container solutions. For specific advice on implementing the pixel using your tag manager, please refer to your tag manager's documentation.
 > The step above is currently the setup inside of GTM.
 
 ***
