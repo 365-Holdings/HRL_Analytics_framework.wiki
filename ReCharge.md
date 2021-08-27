@@ -13,6 +13,10 @@
 ## Installation 
 > When you install Recharge, we automatically insert a Shopify ScriptTag into your store that makes the widget available on every page via CDN. There is no additional installation needed to access the widget code client-side.
 
+## Recharge Analytics
+
+* Recharge has a native integration to Google Analytics to report initial sales. Additional recurring purchases are not always reported and must be watched closely upon initial setup for possible troubleshooting.
+
 
 
 ***
