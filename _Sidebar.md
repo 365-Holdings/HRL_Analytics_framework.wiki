@@ -1,6 +1,6 @@
 Link Guide
 ***
-- [Adwords](https://ads.google.com/home/#!/)
+- [Google Ads](https://ads.google.com/home/#!/)
 - [Bing](https://ui.ads.microsoft.com/)
 - [Facebook](www.facebook.com)
 - [Google Analytics](https://analytics.google.com/analytics/web/provision/#/provision)
