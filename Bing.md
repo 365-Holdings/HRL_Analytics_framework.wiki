@@ -17,20 +17,20 @@
 
 
 ### Conversion Settings
-* Ex
+* ?
 
 ### Conversion Tag
-* Ex
+* ?
 
 ### Dynamic Remarketing Tag
-* Ex
+* ?
 
 ### Tracking Template
-* Ex
+* ?
 
 ***
 
 Primary Knowledge Sources:
-1. Ex
+1. Chris@365-holdings.com
 2. Ex
 3. Ex 
