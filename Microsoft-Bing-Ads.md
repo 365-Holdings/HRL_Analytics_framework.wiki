@@ -19,5 +19,5 @@
 
 Primary Knowledge Sources:
 1. Chris@365-holdings.com
-2. Ex
-3. Ex 
+2. Miranda@365-holdings.com
+3. Kelcey@365-holdings.com
