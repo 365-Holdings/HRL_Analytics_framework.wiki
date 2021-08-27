@@ -1,7 +1,7 @@
 Link Guide
 ***
 - [Google Ads](https://ads.google.com/home/#!/)
-- [Bing](https://ui.ads.microsoft.com/)
+- [Microsoft Bing Ads](https://ui.ads.microsoft.com/)
 - [Facebook](www.facebook.com)
 - [Google Analytics](https://analytics.google.com/analytics/web/provision/#/provision)
 - [Google Tag Manager](https://tagmanager.google.com/)
