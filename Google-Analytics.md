@@ -56,16 +56,7 @@
 >> * Use event value as the goal value for the conversion = YES
 
 * Start Checkout
-> * Goal Setup = Custom
-> * Goal Description
->> * Name = Start Checkout
->> * Goal Type = Event
-> * Goal Detail
->> * Category = BLANK
->> * Action = checkout step - dl_begin_checkout
->> * Label = BLANK
->> * Value = BLANK
->> * Use event value as the goal value for the conversion = yes
+> * Cannot create this goal because the event is a shopify+ elevar event
 
 * Completed Checkout
 > * Goal Setup = Custom
