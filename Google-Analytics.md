@@ -136,21 +136,23 @@
 >> * Assign a monetary value to conversion = OFF
 
 * Enquire Survey Shown
+>> * NOT DONE!!!!!!
 * Enquire Survey Completed
+>> * NOT DONE!!!!!!
 
 ### Channel Mapping
 |Channel Grouping |Rules |
 |-----------------|------|
-|Paid Social     | source = facebook & medium = CPM |
-|Other Social |source=facebook, m.facebook.com , tiktok, etc. |
-|Paid Branded Search |source=google or bing and campaign name contains "brand" |
-|Paid Generic Search |source=google or bing and campaign name does not contain "brand" |
-|Organic Search |default |
-|Affiliate |source contains "avantlink" or "pepperjam" or "addshoppers" or medium contains "affiliate" or URL contains ?AFID or ?AFFID |
-|Broadcast Email |medium contains "campaign-email" |
-|Flow Email |medium contains "flow-email" |
-|SMS |source = postscript or medium=sms |
-|direct/none |default |
+|Paid Social     | _source_ _contains_ facebook _and_ _medium_ _contains_ CPM |
+|Other Social |_source_ _contains_ facebook _or_ tiktok _or_ pinterest _or_ twitter |
+|Paid Branded Search |_source_ _contains_ google _or_ bing _and_ _campaign_ _contains_ brand |
+|Paid Generic Search |_source_ _contains_ google _or_ bing _and_ _campaign_ _does not contain_ brand |
+|Organic Search |_System Defined Channel_ matches _Organic Search_|
+|Affiliate |_source_ _contains_ avantlink _or_ pepperjam _or_ addshoppers _or_ _Medium_ _contains_ affiliate or _Landing Page URL_ _contains_ ?AFID or ?AFFID |
+|Broadcast Email |_Medium_ _contains_ campaign-email |
+|Flow Email |_medium_ _contains_ flow-email |
+|SMS |_source_ _contains_ postscript _or_ _Medium_ _contains_ SMS |
+|direct/none |_System Defined Channel_ matches _Direct_ |
 
 ### View Settings
 |Setting|Value|
