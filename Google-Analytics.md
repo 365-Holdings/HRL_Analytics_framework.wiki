@@ -11,7 +11,8 @@
 > This event comes from the elevar enhanced ecommerce event category which is automatically defined by elevar.
 * add to cart
 > This event comes from the elevar enhanced ecommerce event category which is automatically defined by elevar.
-* checkout step - dl_begin_checkout
+* checkout step - dl_begin_checkout (CURRENTLY N/A DUE TO NOT BEING ON SHOPIFY PLUS)
+> (CURRENTLY N/A DUE TO NOT BEING ON SHOPIFY PLUS)
 > This event comes from the elevar enhanced ecommerce event category which is automatically defined by elevar.
 * purchase
 > This event comes from the elevar enhanced ecommerce event category which is automatically defined by elevar.
