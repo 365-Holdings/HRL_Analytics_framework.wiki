@@ -152,7 +152,7 @@
 |Broadcast Email |_Medium_ _contains_ campaign-email |
 |Flow Email |_medium_ _contains_ flow-email |
 |SMS |_source_ _contains_ postscript _or_ _Medium_ _contains_ SMS |
-|direct/none |System Defined Channel matches Direct |
+|direct/none |_System Defined Channel matches Direct_ |
 
 ### View Settings
 |Setting|Value|
