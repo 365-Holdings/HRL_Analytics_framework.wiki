@@ -136,9 +136,9 @@
 >> * Assign a monetary value to conversion = OFF
 
 * Enquire Survey Shown
->> * NOT DONE!!!!!!
+> * NOT DONE!!!!!!
 * Enquire Survey Completed
->> * NOT DONE!!!!!!
+> * NOT DONE!!!!!!
 
 ### Channel Mapping
 |Channel Grouping |Rules |
@@ -152,7 +152,7 @@
 |Broadcast Email |_Medium_ _contains_ campaign-email |
 |Flow Email |_medium_ _contains_ flow-email |
 |SMS |_source_ _contains_ postscript _or_ _Medium_ _contains_ SMS |
-|direct/none |_System Defined Channel_ matches _Direct_ |
+|direct/none |System Defined Channel matches Direct |
 
 ### View Settings
 |Setting|Value|
