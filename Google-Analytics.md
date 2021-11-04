@@ -143,16 +143,16 @@
 ### Channel Mapping
 |Channel Grouping |Rules |
 |-----------------|------|
-|Paid Social     | _source_ _contains_ facebook _and_ _medium_ _contains_ CPM |
-|Other Social |_source_ _contains_ facebook _or_ tiktok _or_ pinterest _or_ twitter |
-|Paid Branded Search |_source_ _contains_ google _or_ bing _and_ _campaign_ _contains_ brand |
-|Paid Generic Search |_source_ _contains_ google _or_ bing _and_ _campaign_ _does not contain_ brand |
-|Organic Search |_System Defined Channel_ matches _Organic Search_|
-|Affiliate |_source_ _contains_ avantlink _or_ pepperjam _or_ addshoppers _or_ _Medium_ _contains_ affiliate or _Landing Page URL_ _contains_ ?AFID or ?AFFID |
-|Broadcast Email |_Medium_ _contains_ campaign-email |
-|Flow Email |_medium_ _contains_ flow-email |
-|SMS |_source_ _contains_ postscript _or_ _Medium_ _contains_ SMS |
-|direct/none |_System Defined Channel matches Direct_ |
+|Paid Social     | source contains facebook and medium contains CPM |
+|Other Social | source contains facebook or tiktok or pinterest or twitter |
+|Paid Branded Search | source contains google or bing and campaign contains brand |
+|Paid Generic Search | source contains google or bing and campaign does not contain brand |
+|Organic Search | System Defined Channel matches Organic Search |
+|Affiliate | source contains avantlink or pepperjam or addshoppers or Medium contains affiliate or Landing Page URL contains ?AFID or ?AFFID |
+|Broadcast Email | Medium contains campaign-email |
+|Flow Email |medium contains flow-email |
+|SMS |source contains postscript or Medium contains SMS |
+|direct/none |System Defined Channel matches Direct |
 
 ### View Settings
 |Setting|Value|
