@@ -41,7 +41,7 @@
 >> * Action = Viewed Product
 >> * Label = BLANK
 >> * Value = BLANK
->> * Use event value as the goal value for the conversion = yes
+>> * Use event value as the goal value for the conversion = YES
 
 * Add to Cart
 > * Goal Setup = Custom
@@ -49,11 +49,11 @@
 >> * Name = Add to Cart
 >> * Goal Type = Event
 > * Goal Detail
->> * Category = BLANK
+>> * Category = elevar enhanced ecommerce
 >> * Action = add to cart
 >> * Label = BLANK
 >> * Value = BLANK
->> * Use event value as the goal value for the conversion = yes
+>> * Use event value as the goal value for the conversion = YES
 
 * Start Checkout
 > * Goal Setup = Custom
@@ -73,11 +73,11 @@
 >> * Name = Complete Checkout
 >> * Goal Type = Event
 > * Goal Detail
->> * Category = BLANK
+>> * Category = elevar enhanced ecommerce
 >> * Action = purchase
 >> * Label = BLANK
 >> * Value = BLANK
->> * Use event value as the goal value for the conversion = yes
+>> * Use event value as the goal value for the conversion = YES
 
 ### Lead Capture Goals
 * Lead Capture Shown
@@ -90,7 +90,7 @@
 >> * Action = Targeted Overlay
 >> * Label = BLANK
 >> * Value = BLANK
->> * Use event value as the goal value for the conversion = yes
+>> * Use event value as the goal value for the conversion = YES
 
 * Lead Capture Submitted
 > * Goal Setup = Custom
@@ -99,41 +99,41 @@
 >> * Goal Type = Event
 > * Goal Detail
 >> * Category = Justuno
->> * Action = Engagement - Incentivized Form
+>> * Action = Targeted Overlay
 >> * Label = BLANK
 >> * Value = BLANK
->> * Use event value as the goal value for the conversion = yes
+>> * Use event value as the goal value for the conversion = YES
 
 ### Other Goals
 * Scroll Depth
 > * Goal Setup = Custom
 > * Goal Description
->> * Name = Behavior > Scroll Depth
+>> * Name = Behavior > 50% Scroll Depth
 >> * Goal Type = Event
 > * Goal Detail
 >> * Category = Scroll Report
->> * Action begins with 50
+>> * Action = begins with 50
 >> * Label = BLANK
 >> * Value = BLANK
->> * Use event value as the goal value for the conversion = yes
+>> * Use event value as the goal value for the conversion = YES
 
-* Behavior > 5 Pageviews
+* Behavior > 3 Pageviews
 > * Goal Setup = Custom
 > * Goal Description
->> * Name = Behavior > 5 Pageviews
+>> * Name = Behavior > 3 Pageviews
 >> * Goal Type = Pages/Screens per session
 > * Goal Detail
->> * Pages/Screens per session > 5
->> * Assign a monetary value to conversion = off
+>> * Pages/Screens per session > 2
+>> * Assign a monetary value to conversion = OFF
 
-* Behavior > 3 minutes
+* Behavior > 90 Seconds
 > * Goal Setup = Custom
 > * Goal Description
->> * Name = Behavior > 3 minutes
+>> * Name = Behavior > 90 Seconds
 >> * Goal Type = Duration
 > * Goal Detail
->> * Duration greater than 0 hours 3 minutes and 0 seconds
->> * Assign a monetary value to conversion = off
+>> * Duration greater than 0 hours 1 minute and 29 seconds
+>> * Assign a monetary value to conversion = OFF
 
 * Enquire Survey Shown
 * Enquire Survey Completed
@@ -142,7 +142,7 @@
 |Channel Grouping |Rules |
 |-----------------|------|
 |Paid Social     | source = facebook & medium = CPM |
-|Other Social |source=facebook, m.facebook.com , ticktock, etc. |
+|Other Social |source=facebook, m.facebook.com , tiktok, etc. |
 |Paid Branded Search |source=google or bing and campaign name contains "brand" |
 |Paid Generic Search |source=google or bing and campaign name does not contain "brand" |
 |Organic Search |default |
