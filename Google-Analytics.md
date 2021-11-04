@@ -37,8 +37,8 @@
 >> * Name = Viewed Product
 >> * Goal Type = Event
 > * Goal Detail
->> * Category = BLANK
->> * Action = product detailed view
+>> * Category = product page
+>> * Action = Viewed Product
 >> * Label = BLANK
 >> * Value = BLANK
 >> * Use event value as the goal value for the conversion = yes
